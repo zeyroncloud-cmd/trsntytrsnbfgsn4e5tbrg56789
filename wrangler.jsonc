@@ -1,0 +1,8 @@
+{
+  "name": "trsntytrsnbfgsn4e5tbrg56789",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
